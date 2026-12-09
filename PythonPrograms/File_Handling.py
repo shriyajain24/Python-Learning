@@ -14,4 +14,4 @@ file = open("myfile.txt", "r")
 
 print("File Data:", file.read())
 
-file.close()
+file.close() 
