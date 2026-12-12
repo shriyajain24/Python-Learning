@@ -29,5 +29,5 @@ print("After pop :", numbers)
 
 # 6. clear()
 numbers.clear()
-print("After clear :", numbers)
+print("After clear : ", numbers)
 
